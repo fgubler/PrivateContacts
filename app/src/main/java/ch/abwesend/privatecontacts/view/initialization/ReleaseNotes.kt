@@ -62,6 +62,10 @@ object ReleaseNotes {
             versionCode = 122,
             textResourceIds = listOf(R.string.release_notes_v122)
         ),
+        ReleaseNote(
+            versionCode = 123,
+            textResourceIds = listOf(R.string.release_notes_v123_1, R.string.release_notes_v123_2)
+        ),
         // Add more release notes as needed
     )
 }

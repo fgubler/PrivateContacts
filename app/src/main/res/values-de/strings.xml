@@ -572,4 +572,6 @@
     <string name="release_notes_v117">Die Liste der geheimen Kontakte kann jetzt nach Kontaktgruppe (Label) gefiltert werden.</string>
     <string name="release_notes_v119">Neuer Bildschirm zur Verwaltung von Kontaktgruppen (Labels) hinzugefügt.</string>
     <string name="release_notes_v122">Geheime Kontakte können jetzt als blockiert markiert werden, um alle Anrufe von ihnen zu unterdrücken.</string>
+    <string name="release_notes_v123_1">Der konfigurierte Google-Drive-Sicherungsordner kann jetzt direkt aus den Einstellungen für regelmäßige Sicherungen geöffnet werden.</string>
+    <string name="release_notes_v123_2">In den Einstellungen für regelmäßige Sicherungen wird jetzt das Datum der letzten Sicherung angezeigt.</string>
 </resources>

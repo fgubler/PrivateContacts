@@ -1,0 +1,2 @@
+6.4.0
+The configured Google Drive backup folder can now be opened directly from the periodic backup settings, which also show the date of the last backup.

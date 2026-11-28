@@ -572,4 +572,6 @@
     <string name="release_notes_v117">L\'elenco dei contatti segreti può ora essere filtrato per gruppo di contatti (etichetta).</string>
     <string name="release_notes_v119">Aggiunta una nuova schermata per gestire i gruppi di contatti (etichette).</string>
     <string name="release_notes_v122">Aggiunta la possibilità di contrassegnare i contatti segreti come bloccati per sopprimere tutte le loro chiamate.</string>
+    <string name="release_notes_v123_1">La cartella configurata per i backup di Google Drive ora può essere aperta direttamente dalle impostazioni dei backup periodici.</string>
+    <string name="release_notes_v123_2">Le impostazioni dei backup periodici ora mostrano la data dell’ultimo backup.</string>
 </resources>

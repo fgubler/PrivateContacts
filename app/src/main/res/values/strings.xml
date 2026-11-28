@@ -577,4 +577,6 @@
     <string name="release_notes_v117">The list of secret contacts can now be filtered by contact-group (label).</string>
     <string name="release_notes_v119">Added new screen to manage contact-groups (labels).</string>
     <string name="release_notes_v122">Added the option to mark secret contacts as blocked to suppress any calls by them.</string>
+    <string name="release_notes_v123_1">The configured Google Drive backup folder can now be opened directly from the periodic backup settings.</string>
+    <string name="release_notes_v123_2">The periodic backup settings now show the date of the last backup.</string>
 </resources>
