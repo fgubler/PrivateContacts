@@ -498,6 +498,9 @@
     <string name="drive_backup_account_not_selected">Ninguna cuenta seleccionada</string>
     <string name="drive_backup_account_select">Seleccionar cuenta</string>
     <string name="drive_backup_folder_label">Carpeta de Drive</string>
+    <string name="drive_backup_folder_open_failed">No se pudo abrir la carpeta de Google Drive.</string>
+    <string name="backup_last_run_label">Fecha de la última copia de seguridad</string>
+    <string name="backup_last_run_never">Nunca</string>
     <string name="drive_backup_folder_creating">Creando carpeta...</string>
     <string name="drive_backup_folder_not_configured_warning">Copia de seguridad en Google Drive omitida: no hay carpeta de Drive configurada.</string>
     <string name="drive_backup_account_not_signed_in_error">Copia de seguridad en Google Drive fallida: no hay cuenta de Google conectada.</string>
@@ -569,4 +572,6 @@
     <string name="release_notes_v117">La lista de contactos secretos ahora se puede filtrar por grupo de contactos (etiqueta).</string>
     <string name="release_notes_v119">Se ha añadido una nueva pantalla para gestionar los grupos de contactos (etiquetas).</string>
     <string name="release_notes_v122">Se ha añadido la opción de marcar contactos secretos como bloqueados para suprimir todas sus llamadas.</string>
+    <string name="release_notes_v123_1">La carpeta configurada para las copias de seguridad de Google Drive ahora se puede abrir directamente desde los ajustes de copias de seguridad periódicas.</string>
+    <string name="release_notes_v123_2">Los ajustes de copias de seguridad periódicas ahora muestran la fecha de la última copia de seguridad.</string>
 </resources>
