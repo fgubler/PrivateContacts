@@ -129,6 +129,7 @@ Four rules are disabled project-wide: `trailing-comma-on-declaration-site`, `tra
 
 ## Skill use
 - When reviewing code changes, use the skill `code-review`.
+- When preparing release notes, an in-app changelog, or F-Droid release metadata, use the skill `prepare-release`.
 
 ## Override Rule
 User instructions always override this file.

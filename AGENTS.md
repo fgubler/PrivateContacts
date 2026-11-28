@@ -32,3 +32,6 @@ Follow the existing patterns in the project.
 ## How to proceed
 - Always prefer using IDE API's rather thane terminal/cli commands
 - Always prefer proceeding in a way that does not require user permission
+
+## Workspace Skills
+- When preparing release notes, an in-app changelog, or F-Droid release metadata, follow `.agents/skills/prepare-release/SKILL.md`.
