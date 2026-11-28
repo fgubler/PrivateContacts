@@ -15,6 +15,7 @@ import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.IntentSenderRequest
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -850,21 +851,17 @@ object SettingsScreen {
             Spacer(modifier = Modifier.height(10.dp))
 
             SettingsLabel(labelRes = R.string.drive_backup_folder_label)
-            TextButton(
-                enabled = currentSettings.googleDriveFolderId.isNotEmpty(),
-                onClick = {
+            Text(
+                text = currentSettings.googleDriveFolderName.ifEmpty { "—" },
+                style = MaterialTheme.typography.bodyMedium,
+                fontStyle = FontStyle.Italic,
+                modifier = Modifier.clickable(enabled = currentSettings.googleDriveFolderId.isNotEmpty()) {
                     openGoogleDriveFolder(
                         context = context,
                         folderId = currentSettings.googleDriveFolderId,
                     )
-                },
-            ) {
-                Text(
-                    text = currentSettings.googleDriveFolderName.ifEmpty { "—" },
-                    style = MaterialTheme.typography.bodyMedium,
-                    fontStyle = FontStyle.Italic,
-                )
-            }
+                }
+            )
 
             Spacer(modifier = Modifier.height(10.dp))
             SettingsLabel(labelRes = R.string.backup_last_run_label)
