@@ -502,6 +502,9 @@
     <string name="drive_backup_account_not_selected">Nessun account selezionato</string>
     <string name="drive_backup_account_select">Seleziona account</string>
     <string name="drive_backup_folder_label">Cartella Drive</string>
+    <string name="drive_backup_folder_open_failed">Impossibile aprire la cartella Google Drive.</string>
+    <string name="backup_last_run_label">Data dell’ultimo backup</string>
+    <string name="backup_last_run_never">Mai</string>
     <string name="drive_backup_folder_creating">Creazione cartella...</string>
     <string name="drive_backup_folder_not_configured_warning">Backup Google Drive saltato: nessuna cartella Drive configurata.</string>
     <string name="drive_backup_account_not_signed_in_error">Backup Google Drive fallito: nessun account Google connesso.</string>

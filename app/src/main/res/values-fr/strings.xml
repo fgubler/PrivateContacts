@@ -498,6 +498,9 @@
     <string name="drive_backup_account_not_selected">Aucun compte sélectionné</string>
     <string name="drive_backup_account_select">Sélectionner un compte</string>
     <string name="drive_backup_folder_label">Dossier Drive</string>
+    <string name="drive_backup_folder_open_failed">Impossible d’ouvrir le dossier Google Drive.</string>
+    <string name="backup_last_run_label">Date de la dernière sauvegarde</string>
+    <string name="backup_last_run_never">Jamais</string>
     <string name="drive_backup_folder_creating">Création du dossier...</string>
     <string name="drive_backup_folder_not_configured_warning">Sauvegarde Google Drive ignorée : aucun dossier Drive configuré.</string>
     <string name="drive_backup_account_not_signed_in_error">Sauvegarde Google Drive échouée : aucun compte Google connecté.</string>

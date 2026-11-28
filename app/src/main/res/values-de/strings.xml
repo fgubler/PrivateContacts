@@ -498,6 +498,9 @@
     <string name="drive_backup_account_not_selected">Kein Konto ausgewählt</string>
     <string name="drive_backup_account_select">Konto auswählen</string>
     <string name="drive_backup_folder_label">Drive-Ordner</string>
+    <string name="drive_backup_folder_open_failed">Der Google-Drive-Ordner konnte nicht geöffnet werden.</string>
+    <string name="backup_last_run_label">Datum der letzten Sicherung</string>
+    <string name="backup_last_run_never">Nie</string>
     <string name="drive_backup_folder_creating">Ordner wird erstellt...</string>
     <string name="drive_backup_folder_not_configured_warning">Google Drive Backup übersprungen: kein Drive-Ordner konfiguriert.</string>
     <string name="drive_backup_account_not_signed_in_error">Google Drive Backup fehlgeschlagen: kein Google-Konto angemeldet.</string>

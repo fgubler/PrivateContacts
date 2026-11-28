@@ -503,6 +503,9 @@
     <string name="drive_backup_account_not_selected">No account selected</string>
     <string name="drive_backup_account_select">Select account</string>
     <string name="drive_backup_folder_label">Drive folder</string>
+    <string name="drive_backup_folder_open_failed">Could not open the Google Drive folder.</string>
+    <string name="backup_last_run_label">Last backup date</string>
+    <string name="backup_last_run_never">Never</string>
     <string name="drive_backup_folder_creating">Creating folder...</string>
     <string name="drive_backup_folder_not_configured_warning">Google Drive backup skipped: no Drive folder configured.</string>
     <string name="drive_backup_account_not_signed_in_error">Google Drive backup failed: no Google account signed in.</string>

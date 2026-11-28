@@ -6,6 +6,7 @@
 
 package ch.abwesend.privatecontacts.view.screens.settings
 
+import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -96,6 +97,9 @@ import ch.abwesend.privatecontacts.view.util.normalContentColor
 import ch.abwesend.privatecontacts.view.util.tryChangeAppLanguage
 import kotlinx.coroutines.flow.firstOrNull
 import kotlinx.coroutines.launch
+import java.time.LocalDate
+import java.time.format.DateTimeFormatter
+import java.time.format.FormatStyle
 import kotlin.contracts.ExperimentalContracts
 import ch.abwesend.privatecontacts.view.routing.Screen.Settings as SettingsScreen
 
@@ -813,6 +817,7 @@ object SettingsScreen {
         currentSettings: ISettingsState,
         viewModel: SettingsViewModel,
     ) {
+        val context = LocalContext.current
         SettingsCheckbox(
             label = R.string.drive_backup_title,
             description = R.string.drive_backup_description,
@@ -845,13 +850,54 @@ object SettingsScreen {
             Spacer(modifier = Modifier.height(10.dp))
 
             SettingsLabel(labelRes = R.string.drive_backup_folder_label)
+            TextButton(
+                enabled = currentSettings.googleDriveFolderId.isNotEmpty(),
+                onClick = {
+                    openGoogleDriveFolder(
+                        context = context,
+                        folderId = currentSettings.googleDriveFolderId,
+                    )
+                },
+            ) {
+                Text(
+                    text = currentSettings.googleDriveFolderName.ifEmpty { "—" },
+                    style = MaterialTheme.typography.bodyMedium,
+                    fontStyle = FontStyle.Italic,
+                )
+            }
+
+            Spacer(modifier = Modifier.height(10.dp))
+            SettingsLabel(labelRes = R.string.backup_last_run_label)
             Spacer(modifier = Modifier.height(5.dp))
             Text(
-                text = currentSettings.googleDriveFolderName.ifEmpty { "—" },
+                text = formatLastBackupRun(
+                    date = currentSettings.lastBackupDate,
+                    neverRunText = stringResource(R.string.backup_last_run_never),
+                ),
                 style = MaterialTheme.typography.bodyMedium,
                 fontStyle = FontStyle.Italic,
             )
         }
+    }
+
+    private fun openGoogleDriveFolder(context: Context, folderId: String) {
+        val folderUri = "https://drive.google.com/drive/folders/$folderId".toUri()
+        try {
+            val intent = Intent(Intent.ACTION_VIEW, folderUri).apply {
+                setPackage(GOOGLE_DRIVE_PACKAGE)
+            }
+            context.startActivity(intent)
+        } catch (_: ActivityNotFoundException) {
+            Toast.makeText(context, R.string.drive_backup_folder_open_failed, Toast.LENGTH_LONG).show()
+        }
+    }
+
+    private fun formatLastBackupRun(
+        date: LocalDate,
+        neverRunText: String,
+    ): String = when {
+        date != LocalDate.MIN -> date.format(DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM))
+        else -> neverRunText
     }
 
     @Composable
@@ -927,6 +973,8 @@ object SettingsScreen {
         else R.string.settings_use_alternative_icon_and_name_failure_confirmation
         Toast.makeText(context, message, Toast.LENGTH_SHORT).show()
     }
+
+    private const val GOOGLE_DRIVE_PACKAGE = "com.google.android.apps.docs"
 }
 
 private val AuthenticationStatus.canEnableAuthentication: Boolean
