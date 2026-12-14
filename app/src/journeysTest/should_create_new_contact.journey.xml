@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<journey name="should create new contact">
+    <description>
+        Creates a new contact with names, two phone numbers, an email address, an address, a website,
+        a birthday and notes. Then verifies that the contact appears in the contact list and that its
+        detail screen shows the entered data. In the end, the contact is deleted again as cleanup.
+        The journey starts on the contact list screen ("Contacts") with no dialog open.
+        No contact named "Journey Testcontact" must exist before the journey starts.
+        The categories on the "Create Contact" screen are expandable cards: if a category is collapsed,
+        tap its title to expand it. Scroll the screen if a category or field is not visible.
+        Phone numbers and the date may be displayed in a different format (e.g. spacing, locale-specific
+        date format) than they were entered: this is not a failure as long as the value is the same.
+    </description>
+    <actions xml:space="preserve">
+        <action>Verify that the contact list screen with the title "Contacts" is visible</action>
+        <action>Tap the "Create Contact" floating action button</action>
+        <action>Verify that the screen with the title "Create Contact" is visible</action>
+
+        <action>Enter "Journey" into the "First name" field</action>
+        <action>Enter "Testcontact" into the "Last name" field</action>
+
+        <action>Expand the "Phone numbers" category</action>
+        <action>Enter "0791234567" into the empty "Phone number" field</action>
+        <action>Verify that a second, empty "Phone number" field has appeared below the first one</action>
+        <action>Enter "0449876543" into the second, empty "Phone number" field</action>
+
+        <action>Expand the "Email addresses" category</action>
+        <action>Enter "journey.testcontact@example.com" into the "Email address" field</action>
+
+        <action>Expand the "Addresses" category</action>
+        <action>Enter "Bahnhofstrasse 1, 8001 Zurich" into the "Address" field</action>
+
+        <action>Expand the "Events" category</action>
+        <action>Tap the "Add event date" button</action>
+        <action>Verify that the "Edit event date" dialog is visible and its "Type" is "Birthday"</action>
+        <action>Select "15" in the "Day" dropdown</action>
+        <action>Select "March" in the "Month" dropdown</action>
+        <action>Select "1990" in the "Year (optional)" dropdown</action>
+        <action>Tap the "Save" button of the dialog</action>
+        <action>Verify that the "Events" category shows an entry for the 15th of March 1990 with the type "Birthday"</action>
+
+        <action>Expand the "Websites" category</action>
+        <action>Enter "www.example.com" into the "Website" field</action>
+
+        <action>Enter "Created by the journey test" into the "Notes" field of the "Notes" category</action>
+
+        <action>Tap the "Save" icon in the top bar</action>
+        <action>Verify that the contact list screen with the title "Contacts" is visible and contains an entry with the names "Journey" and "Testcontact"</action>
+
+        <action>Tap the contact list entry with the names "Journey" and "Testcontact"</action>
+        <action>Verify that the contact detail screen is visible and its top bar title contains the names "Journey" and "Testcontact"</action>
+        <action>Verify that the phone numbers "0791234567" and "0449876543" are displayed</action>
+        <action>Verify that the email address "journey.testcontact@example.com" is displayed</action>
+        <action>Verify that the address "Bahnhofstrasse 1, 8001 Zurich" is displayed</action>
+        <action>Scroll down until the end of the contact details is reached</action>
+        <action>Verify that a birthday on the 15th of March 1990 is displayed</action>
+        <action>Verify that the website "www.example.com" is displayed</action>
+        <action>Verify that the notes "Created by the journey test" are displayed</action>
+
+        <!-- cleanup: delete the contact again -->
+        <action>Tap the "More actions" icon in the top bar</action>
+        <action>Tap the "Delete Contact" menu item</action>
+        <action>Verify that the "Delete Contact" confirmation dialog is visible</action>
+        <action>Tap the "Yes" button of the dialog</action>
+        <action>Verify that the contact list screen with the title "Contacts" is visible and does not contain an entry with the names "Journey" and "Testcontact"</action>
+    </actions>
+</journey>
